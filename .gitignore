@@ -1,0 +1,10 @@
+# Ignore a specific file
+
+
+# Ignore all files with a specific extension
+*.tfstate.backup
+*.tfstate
+*.terraform.tfstate.backup
+
+# Ignore an entire subfolder
+.terraform/
