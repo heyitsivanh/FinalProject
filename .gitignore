@@ -1,10 +1,13 @@
 # Ignore a specific file
-
+kubernetes/finalproject.tar
+terraform/.terraform/providers/registry.terraform.io/hashicorp/aws/6.75.0/windows_amd64/terraform-provider-aws_v6.75.0_x5.exe
 
 # Ignore all files with a specific extension
 *.tfstate.backup
 *.tfstate
 *.terraform.tfstate.backup
+*.exe
+*.tar
 
 # Ignore an entire subfolder
 .terraform/
